@@ -13,7 +13,7 @@ $host = 'localhost';
 $user = 'root';
 $pass = '';
 $db   = 'sloppyy';
-
+$port = 3306;
 class ApiError extends Exception {
     public function __construct(string $msg, int $code = 400) {
         parent::__construct($msg, $code);
